@@ -2,7 +2,8 @@
 All notable changes go here. Format: Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
-
+## [0.1.8]
+- tracetune now lives in the tensorepoch organization. Project links and package metadata point to https://github.com/tensorepoch/tracetune. No code changes.
 ## [0.1.7]
 - New: `tracetune report` builds a self-contained HTML audit report: outcomes (confirmed, unsupported, verification failed, tool failure), tools that fail, repeated tasks, scrubbed examples, and counts of secrets and personal data found
 - The report makes no network requests, contains no scripts, escapes all trace text, scrubs examples, and has a strict content policy; `--no-examples` leaves out all wording
